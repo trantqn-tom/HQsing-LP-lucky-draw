@@ -37,9 +37,7 @@
     0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
   --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
 
-  --font-sf:
-    "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Inter",
-    system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-sf: "SF Pro Display";
   --font-inter:
     "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-brand: "Montserrat", var(--font-inter);
@@ -170,7 +168,7 @@ input {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 50px;
+  padding: 9px 50px;
   font-family: var(--font-inter);
   font-size: 14px;
   font-weight: 500;
@@ -456,12 +454,12 @@ input {
   font-size: 36px;
   font-weight: 800;
   line-height: 44px;
-  letter-spacing: -0.72px;
   background: var(--grad-title);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   font-family: var(--font-sf);
+  letter-spacing: -0.72px;
 }
 
 /* ===== Countdown ===== */
@@ -582,8 +580,6 @@ input {
   font-weight: 400;
   line-height: 24px;
   font-family: var(--font-sf);
-  letter-spacing: -0.5px;
-  word-spacing: -0.8px;
 }
 .program__list .semi {
   font-weight: 600;
@@ -593,7 +589,6 @@ input {
   text-decoration: underline;
   text-decoration-skip-ink: none;
   text-underline-position: from-font;
-  font-family: var(--font-inter);
 }
 .link:hover {
   text-decoration-thickness: 2px;
@@ -671,7 +666,7 @@ input {
 }
 .product__name {
   color: var(--primary-500);
-  font-weight: 700;
+  font-weight: 600;
 }
 .product__name--lg {
   font-size: 24px;
@@ -711,12 +706,10 @@ input {
   align-items: center;
   gap: 8px;
   color: var(--gray-700);
-  font-size: 17.5px;
+  font-size: 18px;
   font-weight: 500;
   line-height: 28px;
   font-family: var(--font-sf);
-  word-spacing: -1px;
-  letter-spacing: -0.5px;
 }
 .feat__icon {
   width: 24px;
@@ -751,8 +744,6 @@ input {
   font-weight: 600;
   line-height: 30px;
   font-family: var(--font-sf);
-  letter-spacing: -0.5px;
-  word-spacing: -0.8px;
 }
 .lead__sub {
   color: var(--gray-600);
@@ -1050,7 +1041,7 @@ input {
     gap: 48px;
   }
   .site-header__tagline {
-    font-size: 32px;
+    max-width: calc(100% - 53px);
   }
   .deal {
     grid-template-columns: minmax(0, 1fr) 380px;
@@ -1092,7 +1083,6 @@ input {
     height: 40px;
   }
   .site-header__tagline {
-    font-size: 18px;
   }
 
   .tabs-bar__inner {
@@ -1210,6 +1200,13 @@ input {
   }
   .policy {
     gap: 8px;
+    grid-template-columns: 32px minmax(0, 1fr);
+  }
+
+  .policy svg {
+    width: 32px;
+    aspect-ratio: 1;
+    height: auto;
   }
   .policy img {
     width: 32px;
@@ -1254,15 +1251,23 @@ input {
   .deal__grid {
     grid-template-columns: 1fr;
   }
+
+  .promo-bar__item {
+    padding-inline: 24px;
+  }
+
+  .promo-bar__group {
+    gap: 0;
+  }
+
+  .hero {
+    aspect-ratio: 430/780;
+  }
 }
 
-@media (max-width: 374px) {
-  .site-header__tagline {
-    font-size: 15px;
-  }
-  .lead-form__row {
-    flex-direction: column;
-    gap: 24px;
+@media (max-width: 430px) {
+  .lead__title {
+    letter-spacing: -0.5px;
   }
   .lead-form__row > .field {
     width: 100%;
